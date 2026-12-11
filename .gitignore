@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+
+# OS & Temp
+.DS_Store
+*.wav
+*.mp3
+*.gp5
+*.mid
+tmp/
+out/
