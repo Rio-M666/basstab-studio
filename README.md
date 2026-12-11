@@ -2,6 +2,15 @@
 
 `.mp3` / `.wav` 音源からベースラインを自動抽出・採譜し、ブラウザ上で **Guitar Pro 風の小節型TAB譜** として同期再生・編集・書き出しができる 100% OSS の Web アプリ（Demo版プロトタイプ）です。
 
+![BassTab Studio 小節型TABエディタ画面](docs/images/editor-screen.png)
+
+<details>
+<summary>音源アップロード画面を見る</summary>
+
+![BassTab Studio 音源アップロード画面](docs/images/upload-screen.png)
+
+</details>
+
 ## 主な機能
 
 - **音源アップロード & 自動採譜**
